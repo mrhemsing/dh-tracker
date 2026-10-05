@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-18T04:56:26.365Z",
+  "generatedAt": "2026-10-05T17:55:24.566Z",
   "points": [
     {
       "name": "Albumin",
@@ -847,6 +847,17 @@
       "date": "2026-09-17",
       "isCritical": false,
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
+    },
+    {
+      "name": "ANC",
+      "value": 2.1,
+      "units": "x10**9/L",
+      "refLow": 1.8,
+      "refHigh": 7.5,
+      "abnormality": null,
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
       "name": "Basophils",
@@ -2040,6 +2051,17 @@
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
     },
     {
+      "name": "Hematocrit",
+      "value": 0.43,
+      "units": "L/L",
+      "refLow": 0.4,
+      "refHigh": 0.52,
+      "abnormality": null,
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
       "name": "Hemoglobin",
       "date": "2025-02-25",
       "value": 141,
@@ -2852,6 +2874,17 @@
       "date": "2026-09-17",
       "isCritical": false,
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
+    },
+    {
+      "name": "Hemoglobin",
+      "value": 140,
+      "units": "g/L",
+      "refLow": 135,
+      "refHigh": 175,
+      "abnormality": null,
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
       "name": "Immature Granulocytes Absolute",
@@ -3758,6 +3791,17 @@
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
     },
     {
+      "name": "MCV",
+      "value": 103,
+      "units": "fL",
+      "refLow": 80,
+      "refHigh": 100,
+      "abnormality": "Above normal range",
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
       "name": "Monocytes",
       "date": "2026-08-12",
       "value": 0.32,
@@ -4638,6 +4682,17 @@
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
     },
     {
+      "name": "Platelets",
+      "value": 228,
+      "units": "x10**9/L",
+      "refLow": 140,
+      "refHigh": 400,
+      "abnormality": null,
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
       "name": "RBC",
       "date": "2025-02-25",
       "value": 4.36,
@@ -5452,6 +5507,17 @@
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
     },
     {
+      "name": "RBC",
+      "value": 4.15,
+      "units": "x10**12/L",
+      "refLow": 4.3,
+      "refHigh": 6,
+      "abnormality": "Below normal range",
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
       "name": "RDW",
       "date": "2025-02-25",
       "value": 13.5,
@@ -6231,6 +6297,17 @@
       "date": "2026-09-17",
       "isCritical": false,
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
+    },
+    {
+      "name": "RDW",
+      "value": 13.5,
+      "units": "%",
+      "refLow": null,
+      "refHigh": 16,
+      "abnormality": null,
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
       "name": "WBC",
@@ -7056,6 +7133,17 @@
       "date": "2026-09-17",
       "isCritical": false,
       "source": "MyHealth screenshot Sep 17 2026 08:12 AM"
+    },
+    {
+      "name": "WBC",
+      "value": 3.3,
+      "units": "x10**9/L",
+      "refLow": 4,
+      "refHigh": 11,
+      "abnormality": "Below normal range",
+      "date": "2026-10-05",
+      "isCritical": false,
+      "source": "Report_Oct_05_2026_11_54_57.pdf"
     }
   ],
   "events": []
