@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-05T17:55:24.566Z",
+  "generatedAt": "2026-11-16T18:30:50.567386Z",
   "points": [
     {
       "name": "Albumin",
@@ -77,6 +77,17 @@
       "abnormality": "- Result Comment Albumin measured using bromocresol green (BCG) method. Note method-specific reference interval.",
       "isCritical": false,
       "source": "dad-labs-2026-01-27_to_2026-02-02.pdf"
+    },
+    {
+      "name": "Albumin",
+      "value": 46.0,
+      "units": "g/L",
+      "refLow": 35.0,
+      "refHigh": 50.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "ANC",
@@ -860,6 +871,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "ANC",
+      "value": 2.5,
+      "units": "x10**9/L",
+      "refLow": 1.8,
+      "refHigh": 7.5,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Basophils",
       "date": "2026-08-12",
       "value": 0.02,
@@ -880,6 +902,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
+    },
+    {
+      "name": "Basophils Absolute",
+      "value": 0.0,
+      "units": "x10**9/L",
+      "refLow": 0.0,
+      "refHigh": 0.3,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "BilirubinTotal",
@@ -1103,6 +1136,17 @@
       "source": "Report_Jun_19_2026_11_29_57---d0ac20c0-33eb-4c8c-ae4d-6e18f887257e.pdf"
     },
     {
+      "name": "BilirubinTotal",
+      "value": 11.0,
+      "units": "umol/L",
+      "refLow": null,
+      "refHigh": 20.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Calcium",
       "date": "2025-02-25",
       "value": 2.31,
@@ -1180,6 +1224,17 @@
       "source": "dad-labs-2026-01-27_to_2026-02-02.pdf"
     },
     {
+      "name": "Calcium",
+      "value": 2.32,
+      "units": "mmol/L",
+      "refLow": 2.1,
+      "refHigh": 2.6,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "CRP",
       "date": "2026-06-19",
       "value": 5,
@@ -1214,6 +1269,17 @@
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
     },
     {
+      "name": "Eosinophils Absolute",
+      "value": 0.1,
+      "units": "x10**9/L",
+      "refLow": 0.0,
+      "refHigh": 0.7,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "GlucoseRandom",
       "date": "2026-06-19",
       "value": 9.7,
@@ -1224,6 +1290,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jun_19_2026_11_29_57---d0ac20c0-33eb-4c8c-ae4d-6e18f887257e.pdf"
+    },
+    {
+      "name": "GlucoseRandom",
+      "value": 10.4,
+      "units": "mmol/L",
+      "refLow": 3.3,
+      "refHigh": 11.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "Hematocrit",
@@ -2062,6 +2139,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "Hematocrit",
+      "value": 0.43,
+      "units": "L/L",
+      "refLow": 0.4,
+      "refHigh": 0.52,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Hemoglobin",
       "date": "2025-02-25",
       "value": 141,
@@ -2887,6 +2975,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "Hemoglobin",
+      "value": 139.0,
+      "units": "g/L",
+      "refLow": 135.0,
+      "refHigh": 175.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Immature Granulocytes Absolute",
       "date": "2026-07-15",
       "value": 0,
@@ -2907,6 +3006,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
+    },
+    {
+      "name": "Immature Granulocytes Absolute",
+      "value": 0.0,
+      "units": "x10**9/L",
+      "refLow": 0.0,
+      "refHigh": 0.1,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "Lipase",
@@ -2943,6 +3053,17 @@
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
     },
     {
+      "name": "Lymphocytes Absolute",
+      "value": 0.7,
+      "units": "x10**9/L",
+      "refLow": 0.5,
+      "refHigh": 4.5,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Magnesium",
       "date": "2026-06-19",
       "value": 0.84,
@@ -2953,6 +3074,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jun_19_2026_11_29_57---d0ac20c0-33eb-4c8c-ae4d-6e18f887257e.pdf"
+    },
+    {
+      "name": "Magnesium",
+      "value": 0.89,
+      "units": "mmol/L",
+      "refLow": 0.7,
+      "refHigh": 1.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "MCHC",
@@ -2975,6 +3107,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
+    },
+    {
+      "name": "MCHC",
+      "value": 323.0,
+      "units": "g/L",
+      "refLow": 310.0,
+      "refHigh": 360.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "MCV",
@@ -3802,6 +3945,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "MCV",
+      "value": 103.0,
+      "units": "fL",
+      "refLow": 80.0,
+      "refHigh": 100.0,
+      "abnormality": "Above normal range",
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "Monocytes",
       "date": "2026-08-12",
       "value": 0.32,
@@ -3822,6 +3976,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "Report_Jul_29_2026_18_52_29---8999c4be-7f80-469f-8def-5d5206939f1d.pdf"
+    },
+    {
+      "name": "Monocytes Absolute",
+      "value": 0.4,
+      "units": "x10**9/L",
+      "refLow": 0.0,
+      "refHigh": 1.1,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "Phosphate",
@@ -3866,6 +4031,17 @@
       "abnormality": null,
       "isCritical": false,
       "source": "dad-labs-2026-01-27_to_2026-02-02.pdf"
+    },
+    {
+      "name": "Phosphate",
+      "value": 1.19,
+      "units": "mmol/L",
+      "refLow": 0.7,
+      "refHigh": 1.5,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "Platelets",
@@ -4693,6 +4869,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "Platelets",
+      "value": 243.0,
+      "units": "x10**9/L",
+      "refLow": 140.0,
+      "refHigh": 400.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "RBC",
       "date": "2025-02-25",
       "value": 4.36,
@@ -5518,6 +5705,17 @@
       "source": "Report_Oct_05_2026_11_54_57.pdf"
     },
     {
+      "name": "RBC",
+      "value": 4.2,
+      "units": "x10**12/L",
+      "refLow": 4.3,
+      "refHigh": 6.0,
+      "abnormality": "Below normal range",
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
       "name": "RDW",
       "date": "2025-02-25",
       "value": 13.5,
@@ -6308,6 +6506,17 @@
       "date": "2026-10-05",
       "isCritical": false,
       "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
+      "name": "RDW",
+      "value": 13.6,
+      "units": "%",
+      "refLow": null,
+      "refHigh": 16.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     },
     {
       "name": "WBC",
@@ -7144,6 +7353,83 @@
       "date": "2026-10-05",
       "isCritical": false,
       "source": "Report_Oct_05_2026_11_54_57.pdf"
+    },
+    {
+      "name": "WBC",
+      "value": 3.7,
+      "units": "x10**9/L",
+      "refLow": 4.0,
+      "refHigh": 11.0,
+      "abnormality": "Below normal range",
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "MCH",
+      "value": 33.0,
+      "units": "pg",
+      "refLow": 26.0,
+      "refHigh": null,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "MPV",
+      "value": 8.5,
+      "units": "fL",
+      "refLow": 8.0,
+      "refHigh": 12.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "Creatinine",
+      "value": 77.0,
+      "units": "umol/L",
+      "refLow": 50.0,
+      "refHigh": 120.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "eGFRcr",
+      "value": 88.0,
+      "units": "mL/min/1.73m2",
+      "refLow": 59.0,
+      "refHigh": null,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "ALT",
+      "value": 15.0,
+      "units": "U/L",
+      "refLow": null,
+      "refHigh": 70.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
+    },
+    {
+      "name": "ALP",
+      "value": 70.0,
+      "units": "U/L",
+      "refLow": 40.0,
+      "refHigh": 120.0,
+      "abnormality": null,
+      "date": "2026-11-16",
+      "isCritical": false,
+      "source": "Report_Nov_16_2026_12_29_25.pdf"
     }
   ],
   "events": []
