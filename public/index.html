@@ -233,20 +233,21 @@
       function mkChart(id, label, points) {
         const canvas = document.getElementById(id);
         const isCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-        const labels = points.map(p => p.date);
+        const pointDate = p => p.date + (p.sampleTime ? ` ${p.sampleTime}` : '') + (p.sampleLabel ? ` · ${p.sampleLabel}` : '');
+        const labels = points.map(pointDate);
         const values = points.map(p => p.value);
         const rr = getRefRange(points);
 
         const last = points.length ? points[points.length - 1] : null;
-        const lastDate = last ? last.date : null;
+        const lastDate = last ? pointDate(last) : null;
 
         const pointRadius = points.map(p => {
-          if (p.date === lastDate) return isCoarsePointer ? 7 : 5;
+          if (pointDate(p) === lastDate) return isCoarsePointer ? 7 : 5;
           if (p.isCritical) return isCoarsePointer ? 6 : 4;
           return isCoarsePointer ? 4 : 2;
         });
         const pointBg = points.map(p => (
-          p.date === lastDate
+          pointDate(p) === lastDate
             ? '#14532d' // dark green (latest)
             : (p.isCritical ? 'rgba(220, 38, 38, 0.95)' : '#0b63ce')
         ));
@@ -397,7 +398,7 @@
         for (const p of points) {
           (by[p.name] ||= []).push(p);
         }
-        for (const k of Object.keys(by)) by[k].sort((a,b) => a.date.localeCompare(b.date));
+        for (const k of Object.keys(by)) by[k].sort((a,b) => a.date.localeCompare(b.date) || (a.sampleTime || '').localeCompare(b.sampleTime || '') || (a.sampleLabel || '').localeCompare(b.sampleLabel || ''));
 
         // Set subtitle date range from dataset (min/max report dates).
         const firstReportIso = allDates.length ? allDates[0] : null;
